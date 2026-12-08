@@ -104,14 +104,14 @@
       <video:thumbnail_loc>https://dumedah.com/images/guests-in-colourful-gele-and-lace-at.jpg</video:thumbnail_loc>
       <video:title>Event Highlights</video:title>
       <video:description>Highlight film from a traditional event, photographed and filmed by Dumedah.</video:description>
-      <video:content_loc>https://dumedah.com/videos/event-highlights.mp4</video:content_loc>
+      <video:content_loc>https://res.cloudinary.com/jemmiebug/video/upload/v1796723165/event-highlights_bmzwo3.mp4</video:content_loc>
       <video:family_friendly>yes</video:family_friendly>
     </video:video>
     <video:video>
       <video:thumbnail_loc>https://dumedah.com/images/interview-style-video-podcast-frame-of-a.jpg</video:thumbnail_loc>
       <video:title>NE Art — video podcast</video:title>
       <video:description>Interview-style video podcast produced by Dumedah.</video:description>
-      <video:content_loc>https://dumedah.com/videos/ne-art-podcast.mp4</video:content_loc>
+      <video:content_loc>https://res.cloudinary.com/jemmiebug/video/upload/v1796723134/ne-art-podcast_etmqkk.mp4</video:content_loc>
       <video:family_friendly>yes</video:family_friendly>
     </video:video>
     <video:video>
