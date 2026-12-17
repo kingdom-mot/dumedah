@@ -118,10 +118,21 @@
  ]
 }
 </script>
-<noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,500;1,9..144,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<noscript><style>
+  @font-face{ font-family:'Fraunces'; font-style:normal; font-weight:400; font-display:swap; src:url(fonts/fraunces-latin-400-normal.woff2) format('woff2'); }
+  @font-face{ font-family:'Fraunces'; font-style:normal; font-weight:500; font-display:swap; src:url(fonts/fraunces-latin-500-normal.woff2) format('woff2'); }
+  @font-face{ font-family:'Fraunces'; font-style:normal; font-weight:600; font-display:swap; src:url(fonts/fraunces-latin-600-normal.woff2) format('woff2'); }
+  @font-face{ font-family:'Fraunces'; font-style:italic; font-weight:400; font-display:swap; src:url(fonts/fraunces-latin-400-italic.woff2) format('woff2'); }
+  @font-face{ font-family:'Fraunces'; font-style:italic; font-weight:500; font-display:swap; src:url(fonts/fraunces-latin-500-italic.woff2) format('woff2'); }
+  @font-face{ font-family:'Fraunces'; font-style:italic; font-weight:600; font-display:swap; src:url(fonts/fraunces-latin-600-italic.woff2) format('woff2'); }
+  @font-face{ font-family:'Inter'; font-style:normal; font-weight:400; font-display:swap; src:url(fonts/inter-latin-400-normal.woff2) format('woff2'); }
+  @font-face{ font-family:'Inter'; font-style:normal; font-weight:500; font-display:swap; src:url(fonts/inter-latin-500-normal.woff2) format('woff2'); }
+  @font-face{ font-family:'Inter'; font-style:normal; font-weight:600; font-display:swap; src:url(fonts/inter-latin-600-normal.woff2) format('woff2'); }
+  @font-face{ font-family:'JetBrains Mono'; font-style:normal; font-weight:400; font-display:swap; src:url(fonts/jetbrains-mono-latin-400-normal.woff2) format('woff2'); }
+  @font-face{ font-family:'JetBrains Mono'; font-style:normal; font-weight:500; font-display:swap; src:url(fonts/jetbrains-mono-latin-500-normal.woff2) format('woff2'); }
+.reveal{opacity:1!important;transform:none!important}</style></noscript>
+<link rel="preload" as="font" type="font/woff2" href="fonts/inter-latin-400-normal.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="fonts/fraunces-latin-400-italic.woff2" crossorigin>
 
 <style>
   /* ============ TOKENS ============ */
@@ -645,17 +656,6 @@
       <!-- Events -->
       <div class="card show" data-cat="events">
         <div class="frame-img">
-          <span class="sprocket"><span>DSC—0142</span><span>ISO 200</span></span>
-          <img loading="lazy" decoding="async" src="images/black-and-white-close-up-of-a.jpg" width="1000" height="1251" alt="Black and white close-up of a wrist with a silver bracelet, suit cuff and embellished loafer" style="object-position:50% 45%">
-        </div>
-        <div class="caption">
-          <p class="cat">Events — Wedding</p>
-          <h3>Wedding Details</h3>
-          <p class="client">Styling close-up</p>
-        </div>
-      </div>
-      <div class="card show" data-cat="events">
-        <div class="frame-img">
           <span class="sprocket"><span>DSC—0198</span><span>ISO 400</span></span>
           <img loading="lazy" decoding="async" src="images/empty-stage-with-orange-chairs-and-a.jpg" width="1000" height="773" alt="Empty stage with orange chairs and a Standard Chartered branded backdrop" style="object-position:50% 50%">
         </div>
@@ -674,6 +674,17 @@
           <p class="cat">Events — Party</p>
           <h3>Children and Adults Events</h3>
           <p class="client">Birthday party coverage</p>
+        </div>
+      </div>
+      <div class="card show" data-cat="events">
+        <div class="frame-img">
+          <span class="sprocket"><span>DSC—0142</span><span>ISO 200</span></span>
+          <img loading="lazy" decoding="async" src="images/black-and-white-close-up-of-a.jpg" width="1000" height="1251" alt="Black and white close-up of a wrist with a silver bracelet, suit cuff and embellished loafer" style="object-position:50% 45%">
+        </div>
+        <div class="caption">
+          <p class="cat">Events — Wedding</p>
+          <h3>Wedding Details</h3>
+          <p class="client">Styling close-up</p>
         </div>
       </div>
 
